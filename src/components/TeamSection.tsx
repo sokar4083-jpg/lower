@@ -113,7 +113,7 @@ export const TeamSection = () => {
                 <p className="text-accent text-body mb-4">
                   {member.title}
                 </p>
-                <p className="text-primary/70 text-body-sm leading-relaxed mb-6">
+                <p className="text-body text-primary/70 leading-relaxed mb-6">
                   {member.bio}
                 </p>
 

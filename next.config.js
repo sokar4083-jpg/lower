@@ -10,6 +10,7 @@ const nextConfig = {
     deviceSizes: [640, 750, 828, 1024, 1200, 1536, 1920],
     imageSizes: [16, 32, 48, 64, 96, 128, 256],
   },
+  // Simplified config for Vercel compatibility
   async headers() {
     return [
       {

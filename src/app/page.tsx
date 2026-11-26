@@ -1,10 +1,10 @@
-import { MainLayout } from "@/components/MainLayout";
-import { Hero } from "@/components/Hero";
-import { ServicesSection } from "@/components/ServicesSection";
-import { AboutSection } from "@/components/AboutSection";
-import { TeamSection } from "@/components/TeamSection";
-import { ArticlesSection } from "@/components/ArticlesSection";
-import { Footer } from "@/components/Footer";
+import { MainLayout } from "../components/MainLayout";
+import { Hero } from "../components/Hero";
+import { ServicesSection } from "../components/ServicesSection";
+import { AboutSection } from "../components/AboutSection";
+import { TeamSection } from "../components/TeamSection";
+import { ArticlesSection } from "../components/ArticlesSection";
+import { Footer } from "../components/Footer";
 
 export default function HomePage() {
   return (
