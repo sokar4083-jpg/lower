@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://lawfirm-egypt.com/sitemap.xml
+
+# Disallow administrative and private areas
+Disallow: /api/
+Disallow: /admin/
+Disallow: /dashboard/
+
+# Optional: Disallow specific paths if needed
+# Disallow: /privacy/
+# Disallow: /terms/
